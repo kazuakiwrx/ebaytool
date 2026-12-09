@@ -1619,6 +1619,17 @@
       "addedAt": "2026-11-02",
       "addedBy": "KOETEC商品変更画面",
       "status": "waiting"
+    },
+    {
+      "itemId": "307259427166",
+      "store": "yui_chan_store",
+      "title": "LACOSTE + GODZILLA  T-Shirt Size 5  Navy Japan Limited Godzilla Rare",
+      "ebayUrl": "https://www.ebay.com/itm/307259427166",
+      "supplierUrl": "https://jp.mercari.com/item/m37089191808",
+      "reason": "eBay APIレート制限でガードブロック(残り回数0・17:00に回数復帰見込み)。仕入先・価格・画像等はKOETEC内に保存済み。17:00以降の自動反映 or 再保存で解決見込み。",
+      "addedAt": "2026-12-09",
+      "addedBy": "KOETEC商品変更画面",
+      "status": "waiting"
     }
   ]
 }
